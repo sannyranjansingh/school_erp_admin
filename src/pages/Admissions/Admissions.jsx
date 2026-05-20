@@ -67,7 +67,7 @@ const Admissions = () => {
     <div className={styles.container}>
       <div className={styles.header}>
         <div>
-          <h1 className={styles.title}>Admission Management</h1>
+          <h1 className={styles.title}>Admission Management system</h1>
           <p className={styles.subtitle}>Manage student admissions and approvals</p>
         </div>
         <button onClick={() => setShowForm(true)} className={styles.addButton}>
